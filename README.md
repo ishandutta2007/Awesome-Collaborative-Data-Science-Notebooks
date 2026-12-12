@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Databricks Notebooks](https://databricks.com)**  
-
-  Enterprise multi-language (Python, SQL, Scala, R) collaborative notebook workspace featuring real-time co-authoring, Unity Catalog governance, and serverless Spark/GPU compute.
-
-
-
-- **[Google Colab Enterprise](https://google.com)**  
-
-  Managed collaborative Jupyter notebook service on Google Cloud combining Colab's interactive UX with IAM enterprise security, BigQuery integration, and dedicated GPUs/TPUs.
-
-
-
-- **[Amazon SageMaker Studio](https://amazon.com)**  
-
-  Cloud-based ML IDE and JupyterLab workspace offering shareable notebook spaces, elastic compute instances, and end-to-end MLOps integration.
-
-
-
-- **[Hex](https://hex.tech)**  
-
-  Modern collaborative analytics workspace uniting polyglot SQL and Python notebooks, reactive dependency graphs, AI assistance, and interactive published data apps.
-
-
-
-- **[Deepnote](https://deepnote.com)**  
-
-  Cloud-native collaborative data science notebook featuring real-time multiplayer editing, native SQL blocks, AI code generation, and instant dashboard publishing.
-
-
-
-- **[Posit Workbench](https://posit.co)**  
-
-  Enterprise data science platform providing centralized, collaborative access to RStudio Pro, JupyterLab, Jupyter Notebook, and VS Code with scalable cluster compute.
-
-
-
-- **[Observable](https://observablehq.com)**  
-
-  Reactive JavaScript and SQL data visualization notebook and BI canvas built for collaborative exploration, D3/Plot charting, and live data apps.
-
-
-
-- **[Count](https://count.co)**  
-
-  Collaborative visual data canvas combining SQL/Python notebook cells, live warehouse querying, and infinite-whiteboard diagramming for analytics teams.
-
-
-
-- **[JetBrains Datalore](https://jetbrains.com)**  
-
-  Collaborative cloud data science notebook platform offering smart Python/SQL code completion, interactive reports, and managed team environments.
-
-
-
-- **[Noteable (Legacy / Open-Source Lineage)](https://noteable.io)**  
-
-  Collaborative cloud notebook pioneer known for no-code data visualization, real-time commenting, and LLM plugin integrations (whose core architecture inspired open-source notebook extensions).
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon SageMaker Studio](https://amazon.com)** | Cloud-based ML IDE and JupyterLab workspace offering shareable notebook spaces, elastic compute instances, and end-to-end MLOps integration. | **$0.05/hr** (`ml.t3.medium` on-demand) + EBS storage (~$0.14/GB-mo) | **2-month free trial** (new AWS accounts): up to **250 hrs/month** of `ml.t3.medium` usage | ~$600B+ annual revenue / ~$2T+ market cap (Amazon) |
+| **[Google Colab Enterprise](https://google.com)** | Managed collaborative Jupyter notebook service on Google Cloud combining Colab's interactive UX with IAM enterprise security, BigQuery integration, and dedicated GPUs/TPUs. | **$0.16–$0.20/hr** (base `e2-standard-4` vCPU/RAM + disk); T4 GPU ~$0.50–$0.70+/hr | **90-day free trial**: **$300 GCP credit** for new accounts (no standalone free tier; consumer Colab is separate) | ~$350B+ annual revenue / ~$2T+ market cap (Alphabet / Google) |
+| **[Databricks Notebooks](https://databricks.com)** | Enterprise multi-language (Python, SQL, Scala, R) collaborative notebook workspace featuring real-time co-authoring, Unity Catalog governance, and serverless Spark/GPU compute. | **$0.07–$0.10+/DBU** (Model Serving / Jobs Compute) + cloud VM costs | **14-day free trial**: **$400 in platform credits** (plus lightweight Community Edition for personal learning) | **$190B valuation** ($7B+ ARR) |
+| **[Hex](https://hex.tech)** | Modern collaborative analytics workspace uniting polyglot SQL and Python notebooks, reactive dependency graphs, AI assistance, and interactive published data apps. | **$36/editor/month** (Professional) | **Free forever (Community)**: 1 editor, small shared compute, up to **5 published apps**, **7-day** version history, limited AI credits | **$1.2B valuation** ($220M–$272M raised) |
+| **[JetBrains Datalore](https://jetbrains.com)** | Collaborative cloud data science notebook platform offering smart Python/SQL code completion, interactive reports, and managed team environments. | **$29.17/user/month** billed annually ($35/mo monthly, Team/Pro) | **Free forever (Community)**: **120 CPU hrs/month** (2 vCPU, 4 GB RAM), **10 GB** storage, max **2 parallel notebooks**, 1 workspace | **~$700M+ annual revenue** (private) |
+| **[Posit Workbench](https://posit.co)** | Enterprise data science platform providing centralized, collaborative access to RStudio Pro, JupyterLab, Jupyter Notebook, and VS Code with scalable cluster compute. | **~$42,435/year** (Posit Team Basic bundle, up to 10 developers) | **Free trial** via Posit sales or AWS/Azure/GCP Marketplace BYOL evaluation key (Posit Cloud offers a separate free individual tier) | **$164M–$175M total funding** (Series D, private) |
+| **[Observable](https://observablehq.com)** | Reactive JavaScript and SQL data visualization notebook and BI canvas built for collaborative exploration, D3/Plot charting, and live data apps. | **$22–$25/month** (Pro) or **$40–$45/editor/month** (Team) | **Free forever (Starter)**: **1 GB/month** file attachments, **~50 compute min/month**, watermarked embeds, limited private sharing | **$46.1M total funding** (private) |
+| **[Deepnote](https://deepnote.com)** | Cloud-native collaborative data science notebook featuring real-time multiplayer editing, native SQL blocks, AI code generation, and instant dashboard publishing. | **$39/editor/month** billed annually ($49–$59/mo monthly, Team) | **Free forever**: up to **3 editors**, **5 projects**, unlimited Basic machines (2 vCPU, 5 GB RAM), **7-day** history, ~10 AI completions/mo | **$23.8M total funding** (Series A, private) |
+| **[Count](https://count.co)** | Collaborative visual data canvas combining SQL/Python notebook cells, live warehouse querying, and infinite-whiteboard diagramming for analytics teams. | **$49/editor/month** (Pro, up to 75 users) | **Free forever**: up to **5 workspace users**, **3 canvases**, **1 project**, **1 DB connection**, **500 MB** DuckDB/Python VM, **14-day** history | **~$5.4M+ seed funding** (private) |
+| **[Noteable (Legacy / Open-Source Lineage)](https://noteable.io)** | Collaborative cloud notebook pioneer known for no-code data visualization, real-time commenting, and LLM plugin integrations (whose core architecture inspired open-source notebook extensions). | **Discontinued** (platform shut down in Dec 2023; previously freemium Pro/Enterprise) | **Discontinued** (previously offered a free tier for individual developers; shut down Dec 2023) | **$25.1M total funding** (shut down Dec 2023) |
 
 
 
