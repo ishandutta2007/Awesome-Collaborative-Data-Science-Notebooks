@@ -5,7 +5,7 @@
 <p>
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Collaborative-Data-Science-Notebooks/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Collaborative-Data-Science-Notebooks?style=flat-square&logo=github" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Collaborative-Data-Science-Notebooks/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Collaborative-Data-Science-Notebooks?style=flat-square&logo=github" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Collaborative-Data-Science-Notebooks/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -59,87 +59,87 @@ The dedicated **Data Science Notebook Platforms** market is estimated at **$2.8 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+- **[Streamlit](https://github.com/streamlit/streamlit)** [![GitHub_Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
   Faster way to build and share interactive data apps and ML dashboards directly from Python scripts.
 
-- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
+- **[MLflow](https://github.com/mlflow/mlflow)** [![GitHub_Stars](https://img.shields.io/github/stars/mlflow/mlflow?style=social&color=white)](https://github.com/mlflow/mlflow/stargazers)  
   Open-source MLOps platform for tracking experiments, parameters, metrics, and model artifacts alongside collaborative notebooks.
 
-- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
+- **[marimo](https://github.com/marimo-team/marimo)** [![GitHub_Stars](https://img.shields.io/github/stars/marimo-team/marimo?style=social&color=white)](https://github.com/marimo-team/marimo/stargazers)  
   Reactive, reproducible Python notebook stored as pure `.py` files—eliminating hidden state, enabling Git-friendly diffs, and running seamlessly as interactive web apps.
 
-- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
+- **[DVC (Data Version Control)](https://github.com/iterative/dvc)** [![GitHub_Stars](https://img.shields.io/github/stars/iterative/dvc?style=social&color=white)](https://github.com/iterative/dvc/stargazers)  
   Git-native data and ML pipeline versioning system for sharing large datasets and reproducible experiments across teams.
 
-- **[Kubeflow Notebooks](https://github.com/kubeflow/kubeflow)** [![GitHub stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
+- **[Kubeflow Notebooks](https://github.com/kubeflow/kubeflow)** [![GitHub_Stars](https://img.shields.io/github/stars/kubeflow/kubeflow?style=social&color=white)](https://github.com/kubeflow/kubeflow/stargazers)  
   Cloud-native notebook controller for Kubernetes enabling teams to launch isolated JupyterLab, RStudio, and VS Code containers with shared PVC storage and GPUs.
 
-- **[JupyterLab](https://github.com/jupyterlab/jupyterlab)** [![GitHub stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab?style=social&color=white)](https://github.com/jupyterlab/jupyterlab/stargazers)  
+- **[JupyterLab](https://github.com/jupyterlab/jupyterlab)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterlab/jupyterlab?style=social&color=white)](https://github.com/jupyterlab/jupyterlab/stargazers)  
   Next-generation web-based interactive development environment for Jupyter notebooks, code, and data featuring built-in Yjs real-time collaboration (RTC) and rich extensions.
 
-- **[Pyodide](https://github.com/pyodide/pyodide)** [![GitHub stars](https://img.shields.io/github/stars/pyodide/pyodide?style=social&color=white)](https://github.com/pyodide/pyodide/stargazers)  
+- **[Pyodide](https://github.com/pyodide/pyodide)** [![GitHub_Stars](https://img.shields.io/github/stars/pyodide/pyodide?style=social&color=white)](https://github.com/pyodide/pyodide/stargazers)  
   Python scientific stack compiled to WebAssembly enabling collaborative, client-side data science notebooks directly in the browser.
 
-- **[Jupyter Notebook](https://github.com/jupyter/notebook)** [![GitHub stars](https://img.shields.io/github/stars/jupyter/notebook?style=social&color=white)](https://github.com/jupyter/notebook/stargazers)  
+- **[Jupyter Notebook](https://github.com/jupyter/notebook)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyter/notebook?style=social&color=white)](https://github.com/jupyter/notebook/stargazers)  
   Classic, widely adopted web-based interactive computing notebook application built on the Jupyter ecosystem.
 
-- **[JupyterHub](https://github.com/jupyterhub/jupyterhub)** [![GitHub stars](https://img.shields.io/github/stars/jupyterhub/jupyterhub?style=social&color=white)](https://github.com/jupyterhub/jupyterhub/stargazers)  
+- **[JupyterHub](https://github.com/jupyterhub/jupyterhub)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterhub/jupyterhub?style=social&color=white)](https://github.com/jupyterhub/jupyterhub/stargazers)  
   Multi-user server that spawns, manages, and proxies multiple independent single-user Jupyter notebook servers for teams, companies, and classrooms.
 
-- **[Jupytext](https://github.com/mwouts/jupytext)** [![GitHub stars](https://img.shields.io/github/stars/mwouts/jupytext?style=social&color=white)](https://github.com/mwouts/jupytext/stargazers)  
+- **[Jupytext](https://github.com/mwouts/jupytext)** [![GitHub_Stars](https://img.shields.io/github/stars/mwouts/jupytext?style=social&color=white)](https://github.com/mwouts/jupytext/stargazers)  
   Essential plugin pairing `.ipynb` notebooks with clean Markdown, MyST, or Python/R scripts for effortless Git code reviews and team collaboration.
 
-- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Code-driven, Markdown + SQL reactive business intelligence reports version-controlled in Git.
 
-- **[Apache Zeppelin](https://github.com/apache/zeppelin)** [![GitHub stars](https://img.shields.io/github/stars/apache/zeppelin?style=social&color=white)](https://github.com/apache/zeppelin/stargazers)  
+- **[Apache Zeppelin](https://github.com/apache/zeppelin)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/zeppelin?style=social&color=white)](https://github.com/apache/zeppelin/stargazers)  
   Web-based polyglot notebook enabling interactive data analytics and collaborative visualization across Apache Spark, Flink, SQL, Python, and R interpreters.
 
-- **[Papermill](https://github.com/nteract/papermill)** [![GitHub stars](https://img.shields.io/github/stars/nteract/papermill?style=social&color=white)](https://github.com/nteract/papermill/stargazers)  
+- **[Papermill](https://github.com/nteract/papermill)** [![GitHub_Stars](https://img.shields.io/github/stars/nteract/papermill?style=social&color=white)](https://github.com/nteract/papermill/stargazers)  
   Open-source tool for parameterizing, executing, and automating Jupyter notebooks in production data pipelines and scheduled workflows.
 
-- **[Quarto](https://github.com/quarto-dev/quarto-cli)** [![GitHub stars](https://img.shields.io/github/stars/quarto-dev/quarto-cli?style=social&color=white)](https://github.com/quarto-dev/quarto-cli/stargazers)  
+- **[Quarto](https://github.com/quarto-dev/quarto-cli)** [![GitHub_Stars](https://img.shields.io/github/stars/quarto-dev/quarto-cli?style=social&color=white)](https://github.com/quarto-dev/quarto-cli/stargazers)  
   Open-source scientific and technical publishing system converting Jupyter, R Markdown, and Observable notebooks into reproducible reports, dashboards, and websites.
 
-- **[Livebook](https://github.com/livebook-dev/livebook)** [![GitHub stars](https://img.shields.io/github/stars/livebook-dev/livebook?style=social&color=white)](https://github.com/livebook-dev/livebook/stargazers)  
+- **[Livebook](https://github.com/livebook-dev/livebook)** [![GitHub_Stars](https://img.shields.io/github/stars/livebook-dev/livebook?style=social&color=white)](https://github.com/livebook-dev/livebook/stargazers)  
   Interactive and collaborative code notebook for Elixir featuring real-time multiplayer editing, smart cells for ML/SQL, and reproducible Markdown persistence.
 
-- **[Panel (HoloViz)](https://github.com/holoviz/panel)** [![GitHub stars](https://img.shields.io/github/stars/holoviz/panel?style=social&color=white)](https://github.com/holoviz/panel/stargazers)  
+- **[Panel (HoloViz)](https://github.com/holoviz/panel)** [![GitHub_Stars](https://img.shields.io/github/stars/holoviz/panel?style=social&color=white)](https://github.com/holoviz/panel/stargazers)  
   High-level app and dashboarding solution for Python turning notebook prototypes into shareable interactive data apps.
 
-- **[Pluto.jl](https://github.com/fonsp/Pluto.jl)** [![GitHub stars](https://img.shields.io/github/stars/fonsp/Pluto.jl?style=social&color=white)](https://github.com/fonsp/Pluto.jl/stargazers)  
+- **[Pluto.jl](https://github.com/fonsp/Pluto.jl)** [![GitHub_Stars](https://img.shields.io/github/stars/fonsp/Pluto.jl?style=social&color=white)](https://github.com/fonsp/Pluto.jl/stargazers)  
   Simple, reactive notebook environment for Julia where cells automatically re-execute in topological dependency order and save as clean, readable Julia scripts.
 
-- **[JupyterLite](https://github.com/jupyterlite/jupyterlite)** [![GitHub stars](https://img.shields.io/github/stars/jupyterlite/jupyterlite?style=social&color=white)](https://github.com/jupyterlite/jupyterlite/stargazers)  
+- **[JupyterLite](https://github.com/jupyterlite/jupyterlite)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterlite/jupyterlite?style=social&color=white)](https://github.com/jupyterlite/jupyterlite/stargazers)  
   Wasm-powered Jupyter distribution running completely inside the web browser without requiring a central server or Python backend.
 
-- **[Polynote](https://github.com/polynote/polynote)** [![GitHub stars](https://img.shields.io/github/stars/polynote/polynote?style=social&color=white)](https://github.com/polynote/polynote/stargazers)  
+- **[Polynote](https://github.com/polynote/polynote)** [![GitHub_Stars](https://img.shields.io/github/stars/polynote/polynote?style=social&color=white)](https://github.com/polynote/polynote/stargazers)  
   Polyglot notebook environment built by Netflix supporting reproducible Scala, Python, and SQL execution with first-class Apache Spark integration and isolated cell scopes.
 
-- **[Jupyter AI](https://github.com/jupyterlab/jupyter-ai)** [![GitHub stars](https://img.shields.io/github/stars/jupyterlab/jupyter-ai?style=social&color=white)](https://github.com/jupyterlab/jupyter-ai/stargazers)  
+- **[Jupyter AI](https://github.com/jupyterlab/jupyter-ai)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterlab/jupyter-ai?style=social&color=white)](https://github.com/jupyterlab/jupyter-ai/stargazers)  
   Generative AI extension for JupyterLab integrating local and cloud LLMs directly into notebook cells.
 
-- **[Positron](https://github.com/posit-dev/positron)** [![GitHub stars](https://img.shields.io/github/stars/posit-dev/positron?style=social&color=white)](https://github.com/posit-dev/positron/stargazers)  
+- **[Positron](https://github.com/posit-dev/positron)** [![GitHub_Stars](https://img.shields.io/github/stars/posit-dev/positron?style=social&color=white)](https://github.com/posit-dev/positron/stargazers)  
   Next-generation polyglot data science IDE built by Posit for Python and R interactive computing and notebook workflows.
 
-- **[Observable Framework](https://github.com/observablehq/framework)** [![GitHub stars](https://img.shields.io/github/stars/observablehq/framework?style=social&color=white)](https://github.com/observablehq/framework/stargazers)  
+- **[Observable Framework](https://github.com/observablehq/framework)** [![GitHub_Stars](https://img.shields.io/github/stars/observablehq/framework?style=social&color=white)](https://github.com/observablehq/framework/stargazers)  
   Open-source static site generator for building fast, reactive data apps, dashboards, and reports from Markdown, SQL, and JavaScript/Python loaders.
 
-- **[nbdime](https://github.com/jupyter/nbdime)** [![GitHub stars](https://img.shields.io/github/stars/jupyter/nbdime?style=social&color=white)](https://github.com/jupyter/nbdime/stargazers)  
+- **[nbdime](https://github.com/jupyter/nbdime)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyter/nbdime?style=social&color=white)](https://github.com/jupyter/nbdime/stargazers)  
   Content-aware diffing and three-way merging tools built specifically for resolving Git pull request conflicts in `.ipynb` notebooks.
 
-- **[BinderHub](https://github.com/jupyterhub/binderhub)** [![GitHub stars](https://img.shields.io/github/stars/jupyterhub/binderhub?style=social&color=white)](https://github.com/jupyterhub/binderhub/stargazers)  
+- **[BinderHub](https://github.com/jupyterhub/binderhub)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterhub/binderhub?style=social&color=white)](https://github.com/jupyterhub/binderhub/stargazers)  
   Cloud-native service that turns any public or private Git repository into a collection of interactive, reproducible, shareable Jupyter notebooks on demand.
 
-- **[Zero to JupyterHub with Kubernetes](https://github.com/jupyterhub/zero-to-jupyterhub-k8s)** [![GitHub stars](https://img.shields.io/github/stars/jupyterhub/zero-to-jupyterhub-k8s?style=social&color=white)](https://github.com/jupyterhub/zero-to-jupyterhub-k8s/stargazers)  
+- **[Zero to JupyterHub with Kubernetes](https://github.com/jupyterhub/zero-to-jupyterhub-k8s)** [![GitHub_Stars](https://img.shields.io/github/stars/jupyterhub/zero-to-jupyterhub-k8s?style=social&color=white)](https://github.com/jupyterhub/zero-to-jupyterhub-k8s/stargazers)  
   Official Helm chart and deployment framework for scaling multi-tenant JupyterHub workspaces elastically on Kubernetes clusters.
 
-- **[Starboard Notebook](https://github.com/gzuidhof/starboard-notebook)** [![GitHub stars](https://img.shields.io/github/stars/gzuidhof/starboard-notebook?style=social&color=white)](https://github.com/gzuidhof/starboard-notebook/stargazers)  
+- **[Starboard Notebook](https://github.com/gzuidhof/starboard-notebook)** [![GitHub_Stars](https://img.shields.io/github/stars/gzuidhof/starboard-notebook?style=social&color=white)](https://github.com/gzuidhof/starboard-notebook/stargazers)  
   In-browser, zero-backend literal notebook supporting JavaScript, Python (via Pyodide WebAssembly), Markdown, and LaTeX for instant shareable data exploration.
 
-- **[nteract](https://github.com/nteract/nteract)** [![GitHub stars](https://img.shields.io/github/stars/nteract/nteract?style=social&color=white)](https://github.com/nteract/nteract/stargazers)  
+- **[nteract](https://github.com/nteract/nteract)** [![GitHub_Stars](https://img.shields.io/github/stars/nteract/nteract?style=social&color=white)](https://github.com/nteract/nteract/stargazers)  
   Interactive computing suite providing desktop apps, React components, and composable libraries for building custom notebook experiences.
 
 **Frameworks for building custom systems**: Combine **JupyterHub on Kubernetes** or **marimo**, **Jupytext + nbdime** (Git collaboration), **MinIO / S3** (shared datasets), and **Quarto** for a sovereign, enterprise-grade data science platform.
